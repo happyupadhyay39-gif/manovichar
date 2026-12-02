@@ -16,17 +16,19 @@ export default function Recognition() {
             </svg>
             A moment worth celebrating
           </p>
-          <h2 id="recognition-title">A Proud Moment for <span>MANOVICHAR</span></h2>
-          <h3>Recognition Beyond Boundaries</h3>
+          <h2 id="recognition-title">Recognition That Makes Us Proud, A Journey That Inspires Us</h2>
+          <h3>Honoured to Be Among the Top 5 Counselling Practices in Idaho Falls</h3>
           <p className="recognition-description">
-            We are delighted to share a special milestone in Manovichar&apos;s journey.
-            Manovichar has been featured among five counseling practices worth knowing
+            We are proud to share an important milestone in Manovichar&apos;s journey.
+            Manovichar has been recognised among the Five Counselling Practices Worth Knowing
             in Idaho Falls, Idaho, in an article published by Peekwire.
           </p>
           <p className="recognition-description">
-            Being featured in this recognition is an encouraging step forward and a
-            reminder of our commitment to making mental well-being, compassionate
-            guidance, and accessible psychological support matter.
+            As we continue our journey towards becoming a trusted choice for those seeking
+            the best psychologist in Jaipur, this recognition reflects our commitment to
+            making mental health support more accessible, compassionate and meaningful.
+            It encourages us to keep creating a safe space where every individual feels
+            heard, understood and supported.
           </p>
 
           <div className="recognition-award" aria-label="Ranked number two among five counseling practices">
@@ -39,13 +41,13 @@ export default function Recognition() {
             </span>
             <span className="recognition-award-copy">
               <strong>#2 Featured Position</strong>
-              <span>Among Five Counseling Practices in Idaho Falls, Idaho</span>
+              <span>Recognised among five counselling practices in Idaho Falls, Idaho.</span>
             </span>
           </div>
 
           <div className="recognition-publication">
-            <span><b>Publication</b>Peekwire</span>
-            <span><b>Article</b>5 Counseling Practices Worth Knowing in Idaho Falls</span>
+            <span><b>PUBLICATION</b>Peekwire</span>
+            <span><b>FEATURED ARTICLE</b>5 Counselling Practices Worth Knowing in Idaho Falls</span>
           </div>
 
           <a
