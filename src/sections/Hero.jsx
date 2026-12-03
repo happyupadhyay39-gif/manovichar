@@ -7,8 +7,8 @@ export default function Hero() {
       <div className="hero-copy">
         <Sketch kind="wave" className="hero-line" />
         <p className="label">A space to feel understood</p>
-        <h1>Best Psychologist in Jaipur for Emotional Well-being</h1>
-        <p>Your emotions deserve to be heard, understood, and supported. At Manovichar, find compassionate counselling and guidance for a healthier, more balanced life.</p>
-        <div className="row"><Button>Book a Counselling Session</Button><Button href="#about" variant="ghost">Explore Our Services</Button></div>
+        <h1>A Foundation Cell of Social Welfare</h1>
+        <p>A platform for socio-psychological well-being through guidance,counselling and therapy.</p>
+        <div className="row"><Button>Book a Session</Button><Button href="#about" variant="ghost">Explore Manovichar</Button></div>
       </div></div></section>)
 }

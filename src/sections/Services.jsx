@@ -9,22 +9,22 @@ const imageFiles = import.meta.glob('../assets/services/*.jpg', {
 const services = [
   {
     category: 'Core Specialties',
-    title: 'Mental Health Counsellor',
+    title: 'Mental Health Guidance',
     image: imageFiles['../assets/services/mental-health.jpg'],
     imageAlt: 'A one-to-one conversation in a calm setting',
-    label: 'MENTAL HEALTH GUIDANCE',
+    label: 'Individual Support',
     description:
-      'Personalized support for stress, anxiety, emotional wellbeing, confidence and personal growth, including depression counselling in Jaipur.',
+      'Personalized support for emotional wellbeing, stress, anxiety, confidence, and personal growth.',
     tags: ['Emotional wellbeing', 'Personal growth'],
   },
   {
     category: 'Core Specialties',
-    title: 'Relationship & Marriage Counselling',
+    title: 'Relationship & Marriage Therapy',
     image: imageFiles['../assets/services/relationship.jpg'],
     imageAlt: 'Two people talking together in a supportive setting',
-    label: 'RELATIONSHIPS',
+    label: 'Relationships',
     description:
-      'Enhance communication and develop emotional bonds by solving relationship problems with marriage counselling in Jaipur.',
+      'A supportive space to understand communication, emotional connection, conflict, and relationship challenges.',
     tags: ['Communication', 'Connection'],
   },
   {
@@ -32,7 +32,7 @@ const services = [
     title: 'Family Guidance',
     image: imageFiles['../assets/services/family.jpg'],
     imageAlt: 'Family members sharing a thoughtful conversation',
-    label: 'FAMILY SUPPORT',
+    label: 'Family Support',
     description:
       'Helping families build healthier communication, stronger understanding, and supportive relationships.',
     tags: ['Family relationships', 'Understanding'],
@@ -42,7 +42,7 @@ const services = [
     title: 'Career & Vocational Pathing',
     image: imageFiles['../assets/services/Career.jpg'],
     imageAlt: 'A thoughtful conversation about career and future plans',
-    label: 'CAREER GUIDANCE',
+    label: 'Career Guidance',
     description:
       'Guidance for career decisions, academic choices, professional growth, and finding a meaningful direction.',
     tags: ['Career decisions', 'Life direction'],
@@ -52,7 +52,7 @@ const services = [
     title: 'Educational & School Counseling',
     image: imageFiles['../assets/services/School.jpg'],
     imageAlt: 'A student receiving guidance in a supportive setting',
-    label: 'EDUCATIONAL SUPPORT',
+    label: 'Educational Support',
     description:
       'Support for students navigating academic pressure, learning challenges, school transitions, and wellbeing.',
     tags: ['Academic wellbeing', 'School transitions'],
@@ -62,7 +62,7 @@ const services = [
     title: 'Substance & Behavioral Support',
     image: imageFiles['../assets/services/substance.jpg'],
     imageAlt: 'A supportive counselling conversation',
-    label: 'WELLBEING SUPPORT',
+    label: 'Wellbeing Support',
     description:
       'Compassionate guidance to understand substance use and difficult behavioral patterns and work toward lasting change.',
     tags: ['Behavioral change', 'Recovery'],
@@ -72,7 +72,7 @@ const services = [
     title: 'Grief & Bereavement Support',
     image: imageFiles['../assets/services/grief.jpg'],
     imageAlt: 'A quiet moment of reflection',
-    label: 'GRIEF SUPPORT',
+    label: 'Grief Support',
     description:
       'A caring space to process loss, make sense of grief, and find support at your own pace.',
     tags: ['Processing loss', 'Emotional support'],
@@ -82,7 +82,7 @@ const services = [
     title: 'Rehabilitation Counseling',
     image: imageFiles['../assets/services/rehab.jpg'],
     imageAlt: 'A counselling session focused on recovery and progress',
-    label: 'REHABILITATION',
+    label: 'Rehabilitation',
     description:
       'Individualized support for building confidence, coping skills, and meaningful participation through life changes.',
     tags: ['Coping skills', 'Confidence'],
@@ -235,7 +235,7 @@ function ServiceCard({ service }) {
               <li className="service-tag" key={tag}>{tag}</li>
             ))}
           </ul>
-          <span className="service-more">Explore Service <span aria-hidden="true">↗</span></span>
+          <span className="service-more">Explore service <span aria-hidden="true">↗</span></span>
         </div>
       </a>
     </article>
@@ -251,9 +251,10 @@ export default function Services() {
       <div className="services-inner">
         <header className="services-header">
           <p className="services-eyebrow">Thoughtful care, at your pace</p>
-          <h2 id="services-heading">Counselling Services to Support Your Mental Health</h2>
+          <h2 id="services-heading">A little support can make room for change.</h2>
           <p className="services-intro">
-            Your mental well-being needs proper care and attention. At Manovichar, we link you up with a female psychologist in Jaipur and an expert mental health counsellor in Jaipur who will guide you through emotional problems and stress and help you develop a healthy mindset. Experience caring treatment from a trusted provider of the best psychologist in Jaipur.
+            Explore a supportive path for the things on your mind, your relationships,
+            and the life you want to build.
           </p>
         </header>
 
